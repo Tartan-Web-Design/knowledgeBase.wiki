@@ -21,5 +21,16 @@ It's also a good idea to include a sub-domain for the Plesk server itself.  E.g.
 ## Step 3
 Login in to the new Plesk server.  It'll require you to create a new root/admin user and pass.
 
-## Step 3
+## Step 4
 Add the domains previously directed through DNS
+
+## Step 5 
+To gain SSH access, follow these instructions: https://www.digitalocean.com/docs/droplets/how-to/add-ssh-keys/to-existing-droplet/#with-ssh-copy-id
+
+The command to run is:
+
+	ssh-copy-id username@203.0.113.0
+
+This will copy your public key to the server ~/.ssh/authorized_keys
+
+
