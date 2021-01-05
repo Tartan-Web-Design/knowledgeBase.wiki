@@ -34,3 +34,4 @@ The command to run is:
 This will copy your public key to the server ~/.ssh/authorized_keys
 
 
+YOU CAN NOW START ADDING WORDPRESS SITES
